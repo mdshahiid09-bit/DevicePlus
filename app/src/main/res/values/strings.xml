@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Device Plus</string>
+    <string name="channel_alerts_name">Thermal &amp; Device Alerts</string>
+    <string name="channel_alerts_desc">Notifications for high temperature, low storage, and battery reminders.</string>
+</resources>

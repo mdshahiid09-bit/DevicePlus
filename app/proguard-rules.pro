@@ -1,0 +1,3 @@
+-keep class rikka.shizuku.** { *; }
+-dontwarn rikka.shizuku.**
+-keep class com.deviceplus.android.data.local.entity.** { *; }
