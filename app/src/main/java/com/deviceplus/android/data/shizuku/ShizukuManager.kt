@@ -217,8 +217,7 @@ class ShizukuManager(private val context: Context) {
             target = packageName,
             succeeded = res.isSuccess,
             output = res.fold(
-                onSuccess = { raw -> raw.lineSequence().take(45).joinToString("
-") },
+                onSuccess = { raw -> raw.lineSequence().take(45).joinToString("\n") },
                 onFailure = { it.message ?: "Unable to read package diagnostics." }
             )
         )
@@ -265,8 +264,7 @@ class ShizukuManager(private val context: Context) {
             target = "thermalservice",
             succeeded = res.isSuccess,
             output = res.fold(
-                onSuccess = { raw -> raw.lineSequence().take(40).joinToString("
-") },
+                onSuccess = { raw -> raw.lineSequence().take(40).joinToString("\n") },
                 onFailure = { it.message ?: "Unable to query thermalservice." }
             )
         )

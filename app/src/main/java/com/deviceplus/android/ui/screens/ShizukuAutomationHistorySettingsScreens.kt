@@ -140,12 +140,9 @@ fun ShizukuCenterScreen(
                     Text("Wireless Debugging Setup (Android 14)", style = MaterialTheme.typography.titleMedium)
                     Spacer(Modifier.height(6.dp))
                     Text(
-                        "1. Install the official Shizuku app (${ShizukuManager.SHIZUKU_PACKAGE}).
-" +
-                            "2. Enable Developer Options & Wireless Debugging.
-" +
-                            "3. Open Shizuku -> Start via Wireless Debugging -> Pair with pairing code.
-" +
+                        "1. Install the official Shizuku app (${ShizukuManager.SHIZUKU_PACKAGE}).\n" +
+                            "2. Enable Developer Options & Wireless Debugging.\n" +
+                            "3. Open Shizuku -> Start via Wireless Debugging -> Pair with pairing code.\n" +
                             "4. Return here and tap 'Grant Permission'.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
