@@ -154,7 +154,13 @@ class ShizukuManager(private val context: Context) {
             return@withContext Result.failure(IllegalStateException(current.compatibilityNote))
         }
         runCatching {
-            val process = Shizuku.newProcess(args, null, null)
+            val newProcessMethod = Shizuku::class.java.getDeclaredMethod(
+                "newProcess",
+                Array<String>::class.java,
+                Array<String>::class.java,
+                String::class.java
+            ).apply { isAccessible = true }
+            val process = newProcessMethod.invoke(null, args, null, null) as Process
             val stdout = process.inputStream.bufferedReader().use { it.readText() }
             val stderr = process.errorStream.bufferedReader().use { it.readText() }
             val finished = process.waitFor(10, TimeUnit.SECONDS)
